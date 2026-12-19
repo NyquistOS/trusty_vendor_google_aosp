@@ -18,8 +18,10 @@ LKINC ?=  $(LKROOT) \
           external/headers \
           external/trusty/headers \
           trusty/hardware/nxp \
+          trusty/hardware/mediatek \
           trusty/user/base \
           trusty/device/arm/generic-arm64 \
+          trusty/device/mediatek/mt6765 \
           trusty/device/arm/vexpress-a15 \
           trusty/device/common \
           trusty/device/desktop \
